@@ -1,4 +1,4 @@
-###5.1###
+###5.0.1###
 - Japanese translation update
 - more prominent info screen
 - fixes
