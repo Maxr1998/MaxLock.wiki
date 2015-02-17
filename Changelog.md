@@ -54,26 +54,23 @@ As always, all changes located here: https://github.com/Maxr1998/MaxLock/commits
 [/LIST]
 
 ###3.2.1###
-[LIST]
-[*]support for Android 2.3
-[*]workaround for wallpaper bug
-[*]Chinese translation by [MENTION=4756497]liveasx[/MENTION]
-[/LIST]
+-support for Android 2.3
+-workaround for wallpaper bug
+-Chinese translation by @liveasx
 
 ###3.2###
 -added PIN locking type
 -added MasterSwitch shortcut
-[*]added about screen
-[*]added landscape layout for knockcode
-[*]reordered preferences as suggested by [MENTION=5765352]TechnoSparks[/MENTION] ;)
-[*]better filter method in appslist
-[*]translation updates
-[*]LOTS of fixes
+-added about screen
+-added landscape layout for knockcode
+-reordered preferences as suggested by @TechnoSparks ;)
+-better filter method in appslist
+-translation updates
+-LOTS of fixes
 
 
 ###3.1.1###
-[LIST]
-[*]fixed crash
+-fixed crash
 
 ###3.1###
 [LIST]
