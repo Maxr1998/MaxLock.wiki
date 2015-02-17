@@ -10,8 +10,6 @@
 - few Lollipop design tweaks
 - other fixes
 
-As always, all changes located here: https://github.com/Maxr1998/MaxLock/commits/master
-
 ###4.0.4###
 - crash fix in lockscreen
 
@@ -78,14 +76,14 @@ As always, all changes located here: https://github.com/Maxr1998/MaxLock/commits
 ###3.0###
 - Material Design!
 - multipane preferences on tablets
-[*]new UI options, e.g. black text color, hide app name, hide input box
-[*]custom background images
-[*]fixed wallpaper bug
-[*]SHA-256 encryption
-[*]translation updates
-[*]updated all the deprecated stuff
+- new UI options, e.g. black text color, hide app name, hide input box
+- custom background images
+- fixed wallpaper bug
+- SHA-256 encryption
+- translation updates
+- updated all the deprecated stuff
 - lots of other fixes, cleanup
-[*]temporarily disabled master switch because of bugs
+- temporarily disabled master switch because of bugs
 
 ###2.1.1###
 - fixes
