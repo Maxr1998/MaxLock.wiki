@@ -1,5 +1,5 @@
 ###5.0.1###
-- Japanese translation update
+- Japanese translation update by @t61p
 - more prominent info screen
 - fixes
 
