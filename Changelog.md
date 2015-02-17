@@ -1,4 +1,7 @@
-## Changelog ##
+###5.1###
+- Japanese translation update
+- more prominent info screen
+- fixes
 
 ###5.0 Celebrating Xposed Lollipop compatibility!###
 - added Pattern lock
