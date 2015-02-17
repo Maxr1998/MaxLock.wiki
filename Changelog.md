@@ -13,62 +13,61 @@
 As always, all changes located here: https://github.com/Maxr1998/MaxLock/commits/master
 
 ###4.0.4###
--crash fix in lockscreen
+- crash fix in lockscreen
 
 ###4.0.3###
--bugfixes
--custom-app password type knock code now shows correct layout (you have to set password type and password again for apps using knock code)
+- bugfixes
+- custom-app password type knock code now shows correct layout (you have to set password type and password again for apps using knock code)
 
 ###4.0.2###
--many bugfixes
--(Write Settings permission is needed to get system-wallpaper on some Samsung devices)
--Japanese translation by @t61p
+- many bugfixes
+- (Write Settings permission is needed to get system-wallpaper on some Samsung devices)
+- Japanese translation by @t61p
 
 ###4.0.1###
--feature to protect app from being uninstalled
--fixes
+- feature to protect app from being uninstalled
+- fixes
 
 ###4.0###
--Premium features:
-*backup/restore/clear packages list
-*log failed unlock attempts
--translation updates
--fixed MasterSwitch shortcut
--many other fixes
--decreased app size
+- Premium features:
+** backup/restore/clear packages list
+** log failed unlock attempts
+- translation updates
+- fixed MasterSwitch shortcut
+- many other fixes
+- decreased app size
 
 ###3.3: Christmas update!###
--added per app password and locking type
--rewritten lock ui
--improved MasterSwitch, again
--many many other bug and layout fixes, check my git ;)
--changed to language level 1.7 and other build environment fixes
+- added per app password and locking type
+- rewritten lock ui
+- improved MasterSwitch, again
+- many many other bug and layout fixes, check my git ;)
+- changed to language level 1.7 and other build environment fixes
 
 ###3.2.1###
--support for Android 2.3
--workaround for wallpaper bug
--Chinese translation by @liveasx
+- support for Android 2.3
+- workaround for wallpaper bug
+- Chinese translation by @liveasx
 
 ###3.2###
--added PIN locking type
--added MasterSwitch shortcut
--added about screen
--added landscape layout for knockcode
--reordered preferences as suggested by @TechnoSparks ;)
--better filter method in appslist
--translation updates
--LOTS of fixes
+- added PIN locking type
+- added MasterSwitch shortcut
+- added about screen
+- added landscape layout for knockcode
+- reordered preferences as suggested by @TechnoSparks ;)
+- better filter method in appslist
+- translation updates
+- LOTS of fixes
 
 
 ###3.1.1###
--fixed crash
+- fixed crash
 
 ###3.1###
-[LIST]
-[*]fixed Intent extras problem: Yippee-ki-yay, motherf*cker
-[*]MasterSwitch: Welcome back!
-[*]fixed using other background types than custom
-[*]added default input for Fake die
+- fixed Intent extras problem: Yippee-ki-yay, motherf*cker
+- MasterSwitch: Welcome back!
+- fixed using other background types than custom
+- added default input for Fake die
 
 ###3.0.1###
 [LIST]
