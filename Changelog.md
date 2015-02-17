@@ -70,42 +70,40 @@ As always, all changes located here: https://github.com/Maxr1998/MaxLock/commits
 - added default input for Fake die
 
 ###3.0.1###
-[LIST]
-[*]fixed crash on API 15
-[*]fixed password locking type
-[*]fixed dark app theme
-[*]new launcher icon (but not finished yet)
+- fixed crash on API 15
+- fixed password locking type
+- fixed dark app theme
+- new launcher icon (but not finished yet)
 
 ###3.0###
-[LIST]
-[*]Material Design!
-[*]multipane preferences on tablets
+- Material Design!
+- multipane preferences on tablets
 [*]new UI options, e.g. black text color, hide app name, hide input box
 [*]custom background images
 [*]fixed wallpaper bug
 [*]SHA-256 encryption
 [*]translation updates
 [*]updated all the deprecated stuff
-[*]lots of other fixes, cleanup
+- lots of other fixes, cleanup
 [*]temporarily disabled master switch because of bugs
 
 ###2.1.1###
--fixes
+- fixes
 
 ###2.1###
--added master switch
--added better fake die feature: to open app, click on "report" in fc dialog, then enter "start" and click OK to open password entry
--option to use dark style
--option to hide dividers and knock button highlight
--updated German translation by [MENTION=4660165]mihahn[/MENTION]
--fixes
+- added master switch
+- added better fake die feature: to open app, click on "report" in fc dialog, then enter "start" and click OK to open password entry
+- option to use dark style
+- option to hide dividers and knock button highlight
+- updated German translation by @mihahn
+- fixes
 
 ###2.0.1###
--changed package-name
--added Spanish translation from [MENTION=3967831]badkill[/MENTION], thanks!
+- changed package-name
+- added Spanish translation from @badkill, thanks!
 
 ###2.0: Initial re-release with new features###
--new Settings UI
--Knock code lock type
--added German translation from [MENTION=4660165]mihahn[/MENTION], thanks!
--encrypted passwords
+- new Settings UI
+- Knock code lock type
+- added German translation from @mihahn, thanks!
+- encrypted passwords
