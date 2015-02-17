@@ -13,45 +13,36 @@
 As always, all changes located here: https://github.com/Maxr1998/MaxLock/commits/master
 
 ###4.0.4###
-[LIST]
-[*]crash fix in lockscreen
-[/LIST]
+-crash fix in lockscreen
+
 ###4.0.3###
-[LIST]
-[*]bugfixes
-[*]custom-app password type knock code now shows correct layout (you have to set password type and password again for apps using knock code)
-[/LIST]
+-bugfixes
+-custom-app password type knock code now shows correct layout (you have to set password type and password again for apps using knock code)
+
 ###4.0.2###
-[LIST]
-[*]many bugfixes
-[*](Write Settings permission is needed to get system-wallpaper on some Samsung devices)
-[*]Japanese translation by @t61p
-[/LIST]
+-many bugfixes
+-(Write Settings permission is needed to get system-wallpaper on some Samsung devices)
+-Japanese translation by @t61p
+
 ###4.0.1###
-[LIST]
-[*]feature to protect app from being uninstalled
-[*]fixes
-[/LIST]
+-feature to protect app from being uninstalled
+-fixes
 
 ###4.0###
-[LIST]
-[*]Premium features:
-[-]backup/restore/clear packages list
-[-]log failed unlock attempts
-[*]translation updates
-[*]fixed MasterSwitch shortcut
-[*]many other fixes
-[*]decreased app size
-[/LIST]
+-Premium features:
+*backup/restore/clear packages list
+*log failed unlock attempts
+-translation updates
+-fixed MasterSwitch shortcut
+-many other fixes
+-decreased app size
 
 ###3.3: Christmas update!###
-[LIST]
-[*]added per app password and locking type
-[*]rewritten lock ui
-[*]improved MasterSwitch, again
-[*]many many other bug and layout fixes, check my git ;)
-[*]changed to language level 1.7 and other build environment fixes
-[/LIST]
+-added per app password and locking type
+-rewritten lock ui
+-improved MasterSwitch, again
+-many many other bug and layout fixes, check my git ;)
+-changed to language level 1.7 and other build environment fixes
 
 ###3.2.1###
 -support for Android 2.3
