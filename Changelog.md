@@ -1,3 +1,6 @@
+###5.0.2.1###
+- Small fix
+
 ###5.0.2###
 **REBOOT NEEDED after this update!**
 - added MasterSwitch widget instead of shortcut
