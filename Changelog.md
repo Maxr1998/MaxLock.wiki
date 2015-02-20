@@ -1,3 +1,11 @@
+###5.0.2###
+REBOOT NEEDED for after this update!
+- added MasterSwitch widget instead of shortcut
+- improved app launching time
+- Chinese translation update by @liveasx
+- new app icons
+- fixed Snackbar not hidden (continue button in Knock code setup invisible)
+
 ###5.0.1###
 - Japanese translation update by @t61p
 - more prominent info screen
