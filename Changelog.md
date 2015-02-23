@@ -11,7 +11,7 @@
 - Small fix
 
 ###5.0.2###
-**REBOOT NEEDED after this update!**
+**REBOOT REQUIRED after this update!**
 - added MasterSwitch widget instead of shortcut
 - improved app launching time
 - Chinese translation update by @liveasx
