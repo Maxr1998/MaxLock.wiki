@@ -1,3 +1,12 @@
+###5.0.3###
+- improved MasterSwitch widget, now resizable (1x1, 1x2, 2x3...)
+- Quick unlock now also applies for password
+- Passwords consisting of numbers only now show number keyboard (reapplying password required)
+- fixed MasterSwitch shortcut, works for all apps now (not only launcher)
+- updated and fixed the in-app billing library, improved recognition of MaxLock Pro
+- Lollipop and KitKat style improvements
+
+
 ###5.0.2.1###
 - Small fix
 
