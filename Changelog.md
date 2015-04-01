@@ -1,3 +1,13 @@
+###5.1###
+**You need to reboot and launch MaxLock main app at least once after updating!**
+- delayed relock: Don't ask for password for a certain amount of time after last unlock, note that apps still get relocked **only after being cleared from recents!** Thanks to @Intika for creating that feature!
+- ability to exclude activities from lock (WhatsApp Calls users: exclude com.whatsapp.VoipActivity!)
+- Official MaxLock guide by @TechnoSparks
+- more Material design (in app list, new launcher icons)
+- updated Simplified Chinese and Japanese translation, added Traditional Chinese translation (Thanks @alexking99)
+- MANY under-the-hood changes, fixes and improvements, updated all libs, improved MaxLock Pro handling
+- added a MasterSwitch shortcut to launch directly (only visible in Activity browser like Tasker or Nova Launcher), in addition to the widget and the launcher shortcut
+
 ###5.0.3###
 - improved MasterSwitch widget, now resizable (1x1, 1x2, 2x3...)
 - Quick unlock now also applies for password
