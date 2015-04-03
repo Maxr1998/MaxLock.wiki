@@ -1,3 +1,10 @@
+###5.1.1###
+- Fix crash at startup
+- Fix a crash in app list
+- added Mini fake die, which leads you to the unlock screen directly after clicking report in fake die dialog
+- Fix widget not clickable
+- Fix unlimited loading in Guide when no network is available
+
 ###5.1###
 **You need to reboot and launch MaxLock main app at least once after updating!**
 - delayed relock: Don't ask for password for a certain amount of time after last unlock, note that apps still get relocked **only after being cleared from recents!** Thanks to @Intika for creating that feature!
