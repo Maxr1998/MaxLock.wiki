@@ -5,4 +5,4 @@
 + [Google Play Page](https://play.google.com/store/apps/details?id=de.Maxr1998.xposed.maxlock)
 + [Xposed Repo](http://repo.xposed.info/module/de.maxr1998.xposed.maxlock)
 + [Changelog](https://github.com/Maxr1998/MaxLock/wiki/Changelog)
-+ [GitHub](https://github.com/Maxr1998/MaxLock)
++ [Source code](https://github.com/Maxr1998/MaxLock)
